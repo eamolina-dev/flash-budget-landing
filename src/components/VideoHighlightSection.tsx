@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { MobileReveal } from "./MobileReveal";
 
 type Props = {
   id?: string;
@@ -45,12 +46,24 @@ export const VideoHighlightSection = ({
         className="w-full relative h-[45vh] min-h-[320px] max-h-[500px] bg-[#0d0d11] my-1 overflow-hidden flex items-center justify-center"
       >
         {/* Imagen de fondo con overlay oscuro */}
-        <img
-          src={thumbnail}
-          alt={thumbnailAlt}
-          className="absolute inset-0 w-full h-full object-cover opacity-40 scale-105 hover:scale-100 transition-transform duration-700 ease-out"
-        />
+        <MobileReveal direction="right" className="absolute inset-0">
+          <img
+            src={thumbnail}
+            alt={thumbnailAlt}
+            className="absolute inset-0 w-full h-full object-cover opacity-40 scale-105 hover:scale-100 transition-transform duration-700 ease-out"
+          />
+        </MobileReveal>
         <div className="absolute inset-0 bg-gradient-to-t from-[#0d0d11] via-transparent to-[#0d0d11] opacity-80" />
+
+        <div
+          aria-label="Contenido en video"
+          className="video-badge absolute right-5 top-5 z-10 inline-flex items-center gap-2 border border-white/35 bg-[#0d0d11]/60 px-3 py-2 text-[10px] tracking-[0.2em] text-[#f2ece3] backdrop-blur-md md:right-8 md:top-8"
+        >
+          <svg aria-hidden="true" className="h-3 w-3 fill-current" viewBox="0 0 24 24">
+            <path d="M8 5v14l11-7z" />
+          </svg>
+          VIDEO
+        </div>
 
         {/* Contenido compacto centrado */}
         <div className="relative z-10 text-center px-6 max-w-3xl mx-auto flex flex-col items-center">

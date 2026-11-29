@@ -1,3 +1,5 @@
+import { MobileReveal } from "./MobileReveal";
+
 type Props = {
   id?: string;
   image: string;
@@ -27,20 +29,25 @@ export const SplitSection = ({
       className="w-full flex flex-col lg:flex-row lg:min-h-screen my-1 bg-[#0f0f13]"
     >
       <div
-        className={`w-full lg:w-1/2 aspect-[4/5] lg:h-auto relative ${
-          reverse ? "order-1 lg:order-2" : "order-1"
+        className={`w-full lg:w-1/2 aspect-[4/5] lg:h-auto relative overflow-hidden ${
+          reverse ? "order-2 lg:order-2" : "order-2 lg:order-1"
         }`}
       >
-        <img
-          src={image}
-          alt={imageAlt}
-          className="absolute inset-0 w-full h-full object-cover"
-        />
+        <MobileReveal
+          direction={reverse ? "left" : "right"}
+          className="absolute inset-0"
+        >
+          <img
+            src={image}
+            alt={imageAlt}
+            className="absolute inset-0 w-full h-full object-cover"
+          />
+        </MobileReveal>
       </div>
 
       <div
         className={`w-full lg:w-1/2 relative flex items-center justify-center px-8 md:px-16 py-20 md:py-28 ${
-          reverse ? "order-2 lg:order-1" : "order-2"
+          reverse ? "order-1 lg:order-1" : "order-1 lg:order-2"
         }`}
       >
         <div className="max-w-xl">

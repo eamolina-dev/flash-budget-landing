@@ -80,9 +80,9 @@ const fiestaGallery = [
 
 export const PhotographyBudget = () => {
   return (
-    <div className="relative">
+    <div className="relative isolate min-h-screen overflow-x-clip bg-[#111115]">
       <div
-        className="fixed inset-0 w-full h-full bg-cover bg-center -z-50 transition-all duration-700 ease-in-out"
+        className="pointer-events-none fixed inset-0 z-0 w-full h-full bg-cover bg-center transition-all duration-700 ease-in-out"
         style={{
           backgroundImage: "url(/selected/--76-xl.webp)",
         }}

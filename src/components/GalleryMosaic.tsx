@@ -1,3 +1,5 @@
+import { MobileReveal } from "./MobileReveal";
+
 type MosaicImage = {
   src: string;
   alt: string;
@@ -24,12 +26,17 @@ export const GalleryMosaic = ({ title, images }: Props) => {
               key={`${image.src}-${index}`}
               className="mb-4 md:mb-6 break-inside-avoid overflow-hidden"
             >
-              <img
-                src={image.src}
-                alt={image.alt}
-                className="w-full h-auto object-contain"
-                loading="lazy"
-              />
+              <MobileReveal
+                direction={index % 2 === 0 ? "left" : "right"}
+                className="w-full"
+              >
+                <img
+                  src={image.src}
+                  alt={image.alt}
+                  className="w-full h-auto object-contain"
+                  loading="lazy"
+                />
+              </MobileReveal>
             </figure>
           ))}
         </div>

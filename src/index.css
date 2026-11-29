@@ -12,6 +12,11 @@ body,
   min-height: 100%;
 }
 
+html,
+body {
+  overflow-x: clip;
+}
+
 body {
   font-family: "Inter", sans-serif;
   background: #0a0a0d;
@@ -20,4 +25,54 @@ body {
 
 .font-editorial {
   font-family: "Cormorant Garamond", serif;
+}
+
+@media (max-width: 767px) {
+  .mobile-reveal[data-reveal-ready="true"]:not([data-reveal-visible="true"]) {
+    opacity: 0;
+    transform: translate3d(-18px, 0, 0);
+    transition:
+      opacity 420ms ease-out,
+      transform 420ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    will-change: opacity, transform;
+  }
+
+  .mobile-reveal[data-direction="right"][data-reveal-ready="true"]:not(
+      [data-reveal-visible="true"]
+    ) {
+    transform: translate3d(18px, 0, 0);
+  }
+
+  .mobile-reveal[data-reveal-visible="true"] {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    transition:
+      opacity 420ms ease-out,
+      transform 420ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+}
+
+.video-badge {
+  animation: video-badge-pulse 2.8s ease-in-out infinite;
+}
+
+@keyframes video-badge-pulse {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.035);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-reveal,
+  .video-badge {
+    animation: none;
+    transition: none;
+  }
 }

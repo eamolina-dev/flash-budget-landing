@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { MobileReveal } from "./MobileReveal";
 
 type Props = {
   src: string;
@@ -78,14 +79,15 @@ export const DynamicImageSection = ({ src, alt }: Props) => {
       ref={sectionRef}
       className="relative w-full h-[90vh] md:h-screen overflow-hidden my-1"
     >
-      <img
-        ref={imgRef}
-        src={src}
-        alt={alt}
-        className="absolute inset-0 w-full h-full object-cover will-change-transform"
-      />
-
-      <div className="absolute inset-0 bg-black/30 pointer-events-none" />
+      <MobileReveal direction="right" className="absolute inset-0">
+        <img
+          ref={imgRef}
+          src={src}
+          alt={alt}
+          className="absolute inset-0 w-full h-full object-cover will-change-transform"
+        />
+        <div className="absolute inset-0 bg-black/30 pointer-events-none" />
+      </MobileReveal>
     </section>
   );
 };
