@@ -96,36 +96,36 @@ const outdoorGallery = [
   // "/exteriores/--254.webp",
 
   // Fotos activas mezcladas
-  "/exteriores/--41.webp",
-  "/exteriores/--1 (1).webp",
-  "/exteriores/--209.webp",
-  "/exteriores/--12.webp",
-  "/exteriores/--5 (2).webp",
-  "/exteriores/--89.webp",
-  "/exteriores/--24.webp",
-  "/exteriores/--47 (1).webp",
-  "/exteriores/--9.webp",
-  "/exteriores/--350.webp",
-  "/exteriores/--15.webp",
-  "/exteriores/--53.webp",
-  "/exteriores/--1 (3).webp",
-  "/exteriores/--56.webp",
-  "/exteriores/--20.webp",
-  "/exteriores/--215.webp",
-  "/exteriores/--10.webp",
-  "/exteriores/--47 (2).webp",
-  "/exteriores/--29.webp",
-  "/exteriores/--5 (1).webp",
-  "/exteriores/--74.webp",
-  "/exteriores/--11.webp",
-  "/exteriores/--233.webp",
-  "/exteriores/--4.webp",
-  "/exteriores/--51.webp",
-  "/exteriores/--13.webp",
-  "/exteriores/--10 (1).webp",
-  "/exteriores/--26.webp",
-  "/exteriores/--49.webp",
-  "/exteriores/--18 (2).webp",
+  "/webp/exteriores/--41.webp",
+  "/webp/exteriores/--1 (1).webp",
+  "/webp/exteriores/--209.webp",
+  "/webp/exteriores/--12.webp",
+  "/webp/exteriores/--5 (2).webp",
+  "/webp/exteriores/--89.webp",
+  "/webp/exteriores/--24.webp",
+  "/webp/exteriores/--47 (1).webp",
+  "/webp/exteriores/--9.webp",
+  "/webp/exteriores/--350.webp",
+  "/webp/exteriores/--15.webp",
+  "/webp/exteriores/--53.webp",
+  "/webp/exteriores/--1 (3).webp",
+  "/webp/exteriores/--56.webp",
+  "/webp/exteriores/--20.webp",
+  "/webp/exteriores/--215.webp",
+  "/webp/exteriores/--10.webp",
+  "/webp/exteriores/--47 (2).webp",
+  "/webp/exteriores/--29.webp",
+  "/webp/exteriores/--5 (1).webp",
+  "/webp/exteriores/--74.webp",
+  "/webp/exteriores/--11.webp",
+  "/webp/exteriores/--233.webp",
+  "/webp/exteriores/--4.webp",
+  "/webp/exteriores/--51.webp",
+  "/webp/exteriores/--13.webp",
+  "/webp/exteriores/--10 (1).webp",
+  "/webp/exteriores/--26.webp",
+  "/webp/exteriores/--49.webp",
+  "/webp/exteriores/--18 (2).webp",
 ];
 
 
@@ -165,30 +165,30 @@ const prePartyGallery = [
   // "/15juli/--205.webp",
 
   // Galería mezclada y distribuida
-  "/selected/--41.webp",
-  "/15juli/--105.webp",
-  "/15majo/--32.webp",
-  "/15marti/--4.webp",
+  "/webp/selected/--41.webp",
+  "/webp/15juli/--105.webp",
+  "/webp/15majo/--32.webp",
+  "/webp/15marti/--4.webp",
   // "/15juli/--195.webp",
-  "/selected/--75.webp",
-  "/15zoe/--11.webp",
-  "/15juli/--24.webp",
-  "/15marti/--10.webp",
-  "/15juli/--354.webp",
-  "/selected/--112.webp",
-  "/15majo/--63.webp",
-  "/15juli/--8.webp",
-  "/selected/--81.webp",
-  "/15marti/--9.webp",
-  "/15juli/--133.webp",
-  "/selected/--106.webp",
-  "/15juli/--60.webp",
-  "/selected/--138.webp",
+  "/webp/selected/--75.webp",
+  "/webp/15zoe/--11.webp",
+  "/webp/15juli/--24.webp",
+  "/webp/15marti/--10.webp",
+  "/webp/15juli/--354.webp",
+  "/webp/selected/--112.webp",
+  "/webp/15majo/--63.webp",
+  "/webp/15juli/--8.webp",
+  "/webp/selected/--81.webp",
+  "/webp/15marti/--9.webp",
+  "/webp/15juli/--133.webp",
+  "/webp/selected/--106.webp",
+  "/webp/15juli/--60.webp",
+  "/webp/selected/--138.webp",
   // "/15juli/--43.webp",
-  "/selected/--89.webp",
-  "/15juli/--21.webp",
-  "/selected/--178.webp",
-  "/15juli/--167.webp"
+  "/webp/selected/--89.webp",
+  "/webp/15juli/--21.webp",
+  "/webp/selected/--178.webp",
+  "/webp/15juli/--167.webp"
 ];
 
 const entranceGallery = [
@@ -209,34 +209,34 @@ const entranceGallery = [
   // "/15zoe/--514.webp",
 
   // Galería mezclada y distribuida
-  "/selected/--241.webp",
-  "/15majo/--201.webp",
-  "/15marti/--285.webp",
-  "/15zoe/--26.webp",
-  "/15juli/--340.webp",
-  "/15zoe/--278.webp",
-  "/selected/--335.webp",
-  "/15majo/--580.webp",
-  "/15marti/--58.webp",
-  "/15zoe/--194.webp",
-  "/selected/--363.webp",
-  "/15majo/--85.webp",
-  "/15marti/--74.webp",
-  "/15zoe/--493.webp",
-  "/15juli/--262.webp",
-  "/selected/--377.webp",
-  "/15majo/--218.webp",
-  "/15marti/--333.webp",
-  "/15zoe/--55.webp",
-  "/15marti/--24.webp",
-  "/15majo/--604.webp",
-  "/15majo/--568.webp",
-  "/15zoe/--137.webp",
-  "/15zoe/--340.webp",
-  "/15juli/--372.webp",
-  "/15zoe/--508.webp",
-  "/15zoe/--204.webp",
-  "/15zoe/--246.webp",
+  "/webp/selected/--241.webp",
+  "/webp/15majo/--201.webp",
+  "/webp/15marti/--285.webp",
+  "/webp/15zoe/--26.webp",
+  "/webp/15juli/--340.webp",
+  "/webp/15zoe/--278.webp",
+  "/webp/selected/--335.webp",
+  "/webp/15majo/--580.webp",
+  "/webp/15marti/--58.webp",
+  "/webp/15zoe/--194.webp",
+  "/webp/selected/--363.webp",
+  "/webp/15majo/--85.webp",
+  "/webp/15marti/--74.webp",
+  "/webp/15zoe/--493.webp",
+  "/webp/15juli/--262.webp",
+  "/webp/selected/--377.webp",
+  "/webp/15majo/--218.webp",
+  "/webp/15marti/--333.webp",
+  "/webp/15zoe/--55.webp",
+  "/webp/15marti/--24.webp",
+  "/webp/15majo/--604.webp",
+  "/webp/15majo/--568.webp",
+  "/webp/15zoe/--137.webp",
+  "/webp/15zoe/--340.webp",
+  "/webp/15juli/--372.webp",
+  "/webp/15zoe/--508.webp",
+  "/webp/15zoe/--204.webp",
+  "/webp/15zoe/--246.webp",
 ];
 
 const partyGallery = [
@@ -264,35 +264,35 @@ const partyGallery = [
 
 
   // Fotos activas mezcladas para la fiesta
-  "/selected/--913.webp",
-  "/15juli/--897.webp",
-  "/15marti/--642.webp",
-  "/15zoe/--560.webp",
-  "/selected/--523.webp",
-  "/15juli/--605.webp",
-  "/15marti/--409.webp",
-  "/15zoe/--626.webp",
-  "/selected/--605.webp",
-  "/15majo/--842.webp",
-  "/15marti/--612.webp",
-  "/selected/--954.webp",
-  "/15zoe/--388.webp",
-  "/15juli/--823.webp",
-  "/15marti/--494.webp",
-  "/selected/--464.webp",
-  "/15zoe/--588.webp",
-  "/15juli/--491.webp",
-  "/selected/--929.webp",
-  "/15majo/--917.webp",
-  "/15zoe/--699.webp",
-  "/15juli/--899.webp",
-  "/15marti/--534.webp",
-  "/selected/--654.webp",
-  "/15juli/--909.webp",
-  "/15marti/--763.webp",
-  "/selected/--537.webp",
-  "/15marti/--628.webp",
-  "/15marti/--665.webp",
+  "/webp/selected/--913.webp",
+  "/webp/15juli/--897.webp",
+  "/webp/15marti/--642.webp",
+  "/webp/15zoe/--560.webp",
+  "/webp/selected/--523.webp",
+  "/webp/15juli/--605.webp",
+  "/webp/15marti/--409.webp",
+  "/webp/15zoe/--626.webp",
+  "/webp/selected/--605.webp",
+  "/webp/15majo/--842.webp",
+  "/webp/15marti/--612.webp",
+  "/webp/selected/--954.webp",
+  "/webp/15zoe/--388.webp",
+  "/webp/15juli/--823.webp",
+  "/webp/15marti/--494.webp",
+  "/webp/selected/--464.webp",
+  "/webp/15zoe/--588.webp",
+  "/webp/15juli/--491.webp",
+  "/webp/selected/--929.webp",
+  "/webp/15majo/--917.webp",
+  "/webp/15zoe/--699.webp",
+  "/webp/15juli/--899.webp",
+  "/webp/15marti/--534.webp",
+  "/webp/selected/--654.webp",
+  "/webp/15juli/--909.webp",
+  "/webp/15marti/--763.webp",
+  "/webp/selected/--537.webp",
+  "/webp/15marti/--628.webp",
+  "/webp/15marti/--665.webp",
 ];
 
 
@@ -303,12 +303,12 @@ export const PhotographyBudget_v2 = () => {
         <div
           className="fixed inset-0 w-full h-full bg-cover bg-center -z-50 transition-all duration-700 ease-in-out"
           style={{
-            backgroundImage: "url(/15marti/--12.webp)",
+            backgroundImage: "url(/webp/15marti/--12.webp)",
           }}
         />
         <div className="bg-[#111115] relative z-10 outline outline-1 outline-[#111115] -mt-[1px] pt-[1px]">
           <Hero
-            src="/exteriores/--18.webp"
+            src="/webp/exteriores/--18.webp"
             title="Tus 15, para siempre"
             subtitle="Lo único que queda... es la fotografía."
             btnText="VER PROPUESTA"
@@ -319,7 +319,7 @@ export const PhotographyBudget_v2 = () => {
 
           <SplitSection
             id="servicios"
-            image="/exteriores/--4 (2).webp"
+            image="/webp/exteriores/--4 (2).webp"
             imageAlt="Sesión de fotos al aire libre"
             eyebrow="Parte 1 · Exteriores"
             title="Donde empieza la historia"
@@ -337,7 +337,7 @@ export const PhotographyBudget_v2 = () => {
           <VideoHighlightSection
             eyebrow="Resumen en Video"
             title="La Magia de los Exteriores"
-            thumbnail="/exteriores/--113.webp"
+            thumbnail="/webp/exteriores/--113.webp"
             // youtubeUrl="https://www.youtube.com/watch?v=DEw1rgM8SHo"
             youtubeUrl="https://www.youtube.com/watch?v=lKNc0hGVmNw"
             buttonText="VER RESUMEN DE EXTERIORES"
@@ -354,7 +354,7 @@ export const PhotographyBudget_v2 = () => {
           {/* 2. MAQUILLAJE */}
 
           <SplitSection
-            image="/selected/--39.webp"
+            image="/webp/selected/--39.webp"
             imageAlt="Preparación y maquillaje de quinceañera"
             eyebrow="Parte 2 · Preparación"
             title="El backstage"
@@ -362,17 +362,17 @@ export const PhotographyBudget_v2 = () => {
           />
 
           <DynamicImageSection
-            src="/15majo/--118.webp"
+            src="/webp/15majo/--118.webp"
             alt="Detalle de maquillaje en preparación"
           />
 
           <FullImageSection
-            src="/selected/--19.webp"
+            src="/webp/selected/--19.webp"
             alt="Momento íntimo en la previa"
           />
 
           <DynamicImageSection
-            src="/15majo/--120.webp"
+            src="/webp/15majo/--120.webp"
             alt="Detalle de peinado y preparación"
           />
 
@@ -380,7 +380,7 @@ export const PhotographyBudget_v2 = () => {
 
           <SplitSection
             reverse
-            image="/selected/--12.webp"
+            image="/webp/selected/--12.webp"
             imageAlt="Familia acompañando durante la previa"
             eyebrow="Parte 3 · Pre-Fiesta"
             title="Lista para salir"
@@ -396,7 +396,7 @@ export const PhotographyBudget_v2 = () => {
           />
 
           <FullImageSection
-            src="/selected/--191.webp"
+            src="/webp/selected/--191.webp"
             alt="Retrato previo a la fiesta"
           />
           
@@ -409,7 +409,7 @@ export const PhotographyBudget_v2 = () => {
           {/* ENTRADA */}
 
           <SplitSection
-            image="/15marti/--50.webp"
+            image="/webp/15marti/--50.webp"
             imageAlt="Entrada triunfal de quinceañera"
             eyebrow="Parte 4 · La gran entrada"
             title="El gran momento"
@@ -417,12 +417,12 @@ export const PhotographyBudget_v2 = () => {
           />
 
           <DynamicImageSection
-            src="/15zoe/--116.webp"
+            src="/webp/15zoe/--116.webp"
             alt="Abrazo emotivo tras la entrada"
           />
 
           <FullImageSection
-            src="/15juli/--244.webp"
+            src="/webp/15juli/--244.webp"
             alt="Recepción y saludos de seres queridos"
           />
 
@@ -438,7 +438,7 @@ export const PhotographyBudget_v2 = () => {
           <VideoHighlightSection
             eyebrow="Resumen en Video"
             title="La historia de la cumpleañera"
-            thumbnail="/15marti/--74.webp"
+            thumbnail="/webp/15marti/--74.webp"
             youtubeUrl="https://www.youtube.com/watch?v=DEw1rgM8SHo"
             // youtubeUrl="https://www.youtube.com/watch?v=s3O8-vodvKI&list=RDs3O8-vodvKI&start_radio=1"
             buttonText="VER RESUMEN CRONOLÓGICO"
@@ -447,7 +447,7 @@ export const PhotographyBudget_v2 = () => {
           {/* JODA */}
           <SplitSection
             reverse
-            image="/selected/--463.webp"
+            image="/webp/selected/--463.webp"
             imageAlt="Fiesta y baile de quinceañera"
             eyebrow="Parte 5 · La fiesta"
             title="Pista explotada"
@@ -466,7 +466,7 @@ export const PhotographyBudget_v2 = () => {
           <VideoHighlightSection
             eyebrow="Resumen en Video"
             title="La fiesta en movimiento"
-            thumbnail="/15marti/--616.webp"
+            thumbnail="/webp/15marti/--616.webp"
             // youtubeUrl="https://www.youtube.com/watch?v=s3O8-vodvKI&list=RDs3O8-vodvKI&start_radio=1"
             youtubeUrl="https://www.youtube.com/watch?v=V6bDdyTmUK0"
             buttonText="VER RESUMEN DE LA FIESTA"
