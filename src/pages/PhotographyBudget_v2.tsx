@@ -1,5 +1,4 @@
 import { ContactSection } from "../components/ContactSection";
-import { DriveVideoHighlightSection } from "../components/DriveVideoHighlightSection";
 import { DynamicImageSection } from "../components/DynamicImage";
 import { FaqSection } from "../components/FaqSection";
 import { FullImageSection } from "../components/FullImageSection";

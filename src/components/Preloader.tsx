@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 
 // Lista de las imágenes clave o principales que querés precargar obligatoriamente
 const criticalImages = [
@@ -23,7 +23,7 @@ const criticalImages = [
   "/webp/15marti/--616.webp",
 ];
 
-export default function Preloader({ children }) {
+export default function Preloader({ children }: { children: ReactNode }) {
   const [isLoading, setIsLoading] = useState(true);
   const [progress, setProgress] = useState(0);
 
