@@ -57,6 +57,12 @@ export const Hero = ({
 
       <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/20" />
 
+      <img
+        src="/flash_logo.png"
+        alt="Flash Fotofilms"
+        className="absolute right-5 top-5 z-10 w-44 drop-shadow-lg md:right-12 md:top-8 md:w-60"
+      />
+
       <div className="relative z-10 flex items-end h-full px-6 md:px-14 pb-16 md:pb-24">
         <div className="max-w-3xl">
           <p className="text-xs md:text-sm tracking-[0.4em] uppercase text-[#d5cfc5] mb-5">

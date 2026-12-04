@@ -11,39 +11,35 @@ import Preloader from '../components/Preloader';
 
 type Package = {
   name: string;
-  price: string;
+  price?: string;
   details: string[];
 };
 
 const packages: Package[] = [
   {
-    name: "Esencial",
-    price: "USD 790",
+    name: "Fotografía",
+    price: "$820.000",
     details: [
-      "6 hs de cobertura",
-      "1 fotógrafa",
-      "350+ fotos editadas",
-      "Galería privada online",
+      "Book en exteriores sola, con amigas o ambos",
+      "Cobertura de peluquería y maquillaje",
+      "Exteriores, pre-fiesta y fiesta completa",
+      "Pendrive con 800 a 1000 fotos editadas en alta calidad",
     ],
   },
   {
-    name: "Historia",
-    price: "USD 1.150",
+    name: "Video",
+    price: "$640.000",
     details: [
-      "Preparación + fiesta completa",
-      "2 fotógrafos",
-      "600+ fotos editadas",
-      "Adelanto en 72 hs",
+      "Clip en exteriores con tomas aéreas con drone",
+      "Video resumen de la fiesta de aproximadamente 30 min en Full HD",
     ],
   },
   {
-    name: "Legado",
-    price: "USD 1.480",
+    name: "Adicionales / Extras",
     details: [
-      "Cobertura extendida",
-      "Sesión previa",
-      "Álbum premium",
-      "Entrega express + respaldo",
+      "Video de cronología fotográfica: $260.000",
+      "Alquiler de pantalla gigante y proyector: $160.000",
+      "Impresora instantánea en la fiesta: $8.000 cada foto en 10x15 cm (mínimo 50 fotos); calidad premium superior a cabina selfie",
     ],
   },
 ];
@@ -308,8 +304,8 @@ export const PhotographyBudget_v2 = () => {
         <div className="bg-[#111115] relative z-10 outline outline-1 outline-[#111115] -mt-[1px] pt-[1px]">
           <Hero
             src="/webp/exteriores/--18.webp"
-            title="Tus 15, para siempre"
-            subtitle="Lo único que queda... es la fotografía."
+            title="Tus 15 años con Flash"
+            subtitle="La importancia de inmortalizar tus recuerdos"
             btnText="VER PROPUESTA"
             btnHref="#presupuesto"
           />
@@ -321,7 +317,7 @@ export const PhotographyBudget_v2 = () => {
             image="/webp/exteriores/--4 (2).webp"
             imageAlt="Sesión de fotos al aire libre"
             eyebrow="Parte 1 · Exteriores"
-            title="Donde empieza la historia"
+            title="Cobertura de exteriores. Sola, con tus amigas y book nocturno"
             text="Luz natural, risas y primeros momentos."
           />
 
@@ -337,8 +333,12 @@ export const PhotographyBudget_v2 = () => {
             eyebrow="Resumen en Video"
             title="La Magia de los Exteriores"
             thumbnail="/webp/exteriores/--113.webp"
-            // youtubeUrl="https://www.youtube.com/watch?v=DEw1rgM8SHo"
-            youtubeUrl="https://www.youtube.com/watch?v=lKNc0hGVmNw"
+            videos={[
+              { name: "Cele", url: "https://youtu.be/W5whTJ3KbfY" },
+              { name: "Majo", url: "https://youtu.be/z0wWYwll2kc" },
+              { name: "Marti", url: "https://youtu.be/jv3lhHLRmNg" },
+              { name: "Renata", url: "https://youtu.be/6tAfqiYOAp8" },
+            ]}
             buttonText="VER RESUMEN DE EXTERIORES"
           />
 
@@ -356,23 +356,26 @@ export const PhotographyBudget_v2 = () => {
             image="/webp/selected/--39.webp"
             imageAlt="Preparación y maquillaje de quinceañera"
             eyebrow="Parte 2 · Preparación"
-            title="El backstage"
+            title="Cobertura de peinado y maquillaje"
             text="Detalles, miradas y la emoción previa."
           />
 
           <DynamicImageSection
             src="/webp/15majo/--118.webp"
             alt="Detalle de maquillaje en preparación"
+            mobileLandscape
           />
 
           <FullImageSection
             src="/webp/selected/--19.webp"
             alt="Momento íntimo en la previa"
+            mobileLandscape
           />
 
           <DynamicImageSection
             src="/webp/15majo/--120.webp"
             alt="Detalle de peinado y preparación"
+            mobileLandscape
           />
 
           {/* HOTELES | PRE-FIESTA */}
@@ -383,7 +386,7 @@ export const PhotographyBudget_v2 = () => {
             imageAlt="Familia acompañando durante la previa"
             eyebrow="Parte 3 · Pre-Fiesta"
             title="Lista para salir"
-            text="Instantes únicos antes de llegar al salón."
+            text="Instantes únicos antes de llegar al salón. Cobertura completa de la fiesta."
           />
 
           <GalleryMosaic
@@ -392,6 +395,18 @@ export const PhotographyBudget_v2 = () => {
               src,
               alt: `La previa ${index + 1}`,
             }))}
+          />
+
+          <VideoHighlightSection
+            eyebrow="Resumen en Video"
+            title="La historia de la cumpleañera"
+            thumbnail="/webp/15marti/--74.webp"
+            videos={[
+              { name: "Marti", url: "https://youtu.be/cLijwKYUMwI" },
+              { name: "Ambar", url: "https://youtu.be/lfHRrV8Qg8w" },
+              { name: "Giuli", url: "https://youtu.be/DEw1rgM8SHo" },
+            ]}
+            buttonText="VER RESUMEN CRONOLÓGICO"
           />
 
           <FullImageSection
@@ -433,16 +448,6 @@ export const PhotographyBudget_v2 = () => {
             }))}
           />
 
-          {/* LINK TO VIDEO */}
-          <VideoHighlightSection
-            eyebrow="Resumen en Video"
-            title="La historia de la cumpleañera"
-            thumbnail="/webp/15marti/--74.webp"
-            youtubeUrl="https://www.youtube.com/watch?v=DEw1rgM8SHo"
-            // youtubeUrl="https://www.youtube.com/watch?v=s3O8-vodvKI&list=RDs3O8-vodvKI&start_radio=1"
-            buttonText="VER RESUMEN CRONOLÓGICO"
-          />
-
           {/* JODA */}
           <SplitSection
             reverse
@@ -466,8 +471,10 @@ export const PhotographyBudget_v2 = () => {
             eyebrow="Resumen en Video"
             title="La fiesta en movimiento"
             thumbnail="/webp/15marti/--616.webp"
-            // youtubeUrl="https://www.youtube.com/watch?v=s3O8-vodvKI&list=RDs3O8-vodvKI&start_radio=1"
-            youtubeUrl="https://www.youtube.com/watch?v=V6bDdyTmUK0"
+            videos={[
+              { name: "Majo", url: "https://youtu.be/lqxsF8o02t0" },
+              { name: "Zoe", url: "https://youtu.be/Z91yUa8PpKE" },
+            ]}
             buttonText="VER RESUMEN DE LA FIESTA"
           />
 
@@ -481,11 +488,8 @@ export const PhotographyBudget_v2 = () => {
                   Inversión
                 </p>
                 <h2 className="font-editorial text-5xl md:text-7xl font-medium mb-6 text-[#f2ece3]">
-                  Propuestas para tus 15
+                  15 años 2027 · enero a mayo
                 </h2>
-                <p className="text-[#c9c0b4] text-lg leading-relaxed">
-                  Elegí la opción que mejor se adapte a tu día.
-                </p>
               </div>
 
               <div className="grid gap-10 md:grid-cols-3">
@@ -497,9 +501,11 @@ export const PhotographyBudget_v2 = () => {
                     <h3 className="font-editorial text-4xl md:text-5xl text-[#f2ece3] mb-3">
                       {pack.name}
                     </h3>
-                    <p className="text-3xl font-light text-[#e5dbcd] mb-7">
-                      {pack.price}
-                    </p>
+                    {pack.price ? (
+                      <p className="text-3xl font-light text-[#e5dbcd] mb-7">
+                        {pack.price}
+                      </p>
+                    ) : null}
                     <ul className="space-y-3 text-[#c9c0b4]">
                       {pack.details.map((detail) => (
                         <li key={detail}>— {detail}</li>

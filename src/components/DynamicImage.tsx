@@ -4,9 +4,14 @@ import { MobileReveal } from "./MobileReveal";
 type Props = {
   src: string;
   alt: string;
+  mobileLandscape?: boolean;
 };
 
-export const DynamicImageSection = ({ src, alt }: Props) => {
+export const DynamicImageSection = ({
+  src,
+  alt,
+  mobileLandscape = false,
+}: Props) => {
   const sectionRef = useRef<HTMLElement | null>(null);
   const imgRef = useRef<HTMLImageElement | null>(null);
 
@@ -77,7 +82,11 @@ export const DynamicImageSection = ({ src, alt }: Props) => {
   return (
     <section
       ref={sectionRef}
-      className="relative w-full h-[90vh] md:h-screen overflow-hidden my-1"
+      className={`relative w-full ${
+        mobileLandscape
+          ? "aspect-[3/2] h-auto md:aspect-auto md:h-screen"
+          : "h-[90vh] md:h-screen"
+      } overflow-hidden my-1`}
     >
       <MobileReveal direction="right" className="absolute inset-0">
         <img

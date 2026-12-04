@@ -29,7 +29,7 @@ export const SplitSection = ({
       className="w-full flex flex-col lg:flex-row lg:min-h-screen my-1 bg-[#0f0f13]"
     >
       <div
-        className={`w-full lg:w-1/2 aspect-[4/5] lg:h-auto relative overflow-hidden ${
+        className={`w-full lg:w-1/2 aspect-[4/3] lg:aspect-auto lg:h-auto relative overflow-hidden ${
           reverse ? "order-2 lg:order-2" : "order-2 lg:order-1"
         }`}
       >
