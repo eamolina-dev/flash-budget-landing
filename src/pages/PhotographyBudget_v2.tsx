@@ -488,7 +488,7 @@ export const PhotographyBudget_v2 = () => {
                   Inversión
                 </p>
                 <h2 className="font-editorial text-5xl md:text-7xl font-medium mb-6 text-[#f2ece3]">
-                  15 años 2027 · enero a mayo
+                  15 años 2027
                 </h2>
               </div>
 
